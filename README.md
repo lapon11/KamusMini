@@ -1,4 +1,7 @@
 # Kamus Mini Inggris - Indonesia
+**Nama Kelompok**
+1. Lebda Kalandra Jambunada 202510370110043
+2. Lalu Muhammad Nauval Aulia Hanzain 202510370110047
 
 ## Deskripsi
 
