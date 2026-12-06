@@ -32,7 +32,7 @@ Kamus Mini adalah aplikasi sederhana yang dibuat menggunakan bahasa pemrograman 
 ## Screenshot Aplikasi
 
 ### 1. Tampilan Awal
-![Tampilan Awal](<Screenshot 2026-12-06 225049>)
+![Tampilan Awal](<Screenshot 2026-12-06 225049,png>)
 
 ### 2. Hasil Terjemahan
 
