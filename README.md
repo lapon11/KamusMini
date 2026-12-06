@@ -47,6 +47,4 @@ Kamus Mini adalah aplikasi sederhana yang dibuat menggunakan bahasa pemrograman 
 
 ## Struktur Data
 
-Pada aplikasi ini digunakan struktur data HashMap untuk menyimpan kumpulan kosakata. Setiap data terdiri dari dua bagian, yaitu key dan value. Key digunakan untuk menyimpan kata dalam Bahasa Inggris, sedangkan value berisi arti kata dalam Bahasa Indonesia.
-
-Dengan menggunakan HashMap, proses pencarian terjemahan dapat dilakukan berdasarkan kata yang dimasukkan oleh pengguna.
+Pada aplikasi ini digunakan struktur data HashMap untuk menyimpan kumpulan kosakata. Setiap data terdiri dari dua bagian, yaitu key dan value. Key digunakan untuk menyimpan kata dalam Bahasa Inggris, sedangkan value berisi arti kata dalam Bahasa Indonesia. Dengan menggunakan HashMap, proses pencarian terjemahan dapat dilakukan berdasarkan kata yang dimasukkan oleh pengguna.
