@@ -36,11 +36,11 @@ Kamus Mini adalah aplikasi sederhana yang dibuat menggunakan bahasa pemrograman 
 
 ### 2. Hasil Terjemahan
 
-Masukkan screenshot ketika aplikasi berhasil menerjemahkan kata Bahasa Inggris ke Bahasa Indonesia.
+![Hasil Terjemahan](<Screenshot 2026-12-06 225105.png>)
 
 ### 3. Kata Tidak Ditemukan
 
-Masukkan screenshot ketika aplikasi menampilkan pesan peringatan karena kata yang dimasukkan tidak terdapat dalam kamus.
+![Kata Tidak Ditemukan](<Screenshot 2026-12-06 225124.png>)
 
 ## Struktur Data
 
