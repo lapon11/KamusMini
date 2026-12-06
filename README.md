@@ -32,8 +32,7 @@ Kamus Mini adalah aplikasi sederhana yang dibuat menggunakan bahasa pemrograman 
 ## Screenshot Aplikasi
 
 ### 1. Tampilan Awal
-
-Masukkan screenshot halaman utama aplikasi Kamus Mini pada bagian ini.
+![Tampilan Awal](<Screenshot 2026-12-06 225049>)
 
 ### 2. Hasil Terjemahan
 
